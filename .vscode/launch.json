@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "Flutter (lib\\note.dart)",
+            "type": "dart",
+            "request": "launch",
+            "program": "lib\\note.dart"
+        },
+        {
+            "name": "notes_for_me (Flutter)",
+            "program": "lib/main.dart",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
